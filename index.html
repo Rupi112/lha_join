@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подключение к серверу</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #2c8ef4;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 18px;
+    }
+  </style>
+  <script>
+    // Попытка автоматического редиректа
+    window.onload = function() {
+      window.location.href = "steam://connect/45.11.16.73:7035";
+    };
+  </script>
+</head>
+<body>
+  <h2>Подключение к серверу Lost Hope Academy!</h2>
+  <p>Если автоматический переход не сработал — нажми кнопку ниже:</p>
+  <a class="button" href="steam://connect/45.11.16.73:7035">Подключиться</a>
+</body>
+</html>
